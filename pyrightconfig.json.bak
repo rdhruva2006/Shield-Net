@@ -1,0 +1,15 @@
+{
+    "venvPath": "shield-net-server",
+    "venv": "venv",
+    "extraPaths": [
+        "shield-net-server"
+    ],
+    "executionEnvironments": [
+        {
+            "root": "shield-net-server",
+            "extraPaths": [
+                "."
+            ]
+        }
+    ]
+}

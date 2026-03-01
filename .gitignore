@@ -1,0 +1,14 @@
+# Node/React
+node_modules/
+dist/
+.env
+
+# Python/FastAPI
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local DB/Logs
+*.log
+.DS_Store
